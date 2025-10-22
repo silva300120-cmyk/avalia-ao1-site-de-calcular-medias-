@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Média Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cálculo de Médias</h1>
+
+        <div id="notas-bimestres">
+            <div class="bimestre" id="bimestre-1">
+                <h2>1º Bimestre</h2>
+                <label for="b1n1">Nota 1:</label>
+                <input type="number" id="b1n1" min="0" max="10" step="0.1" value="0"><br>
+                <label for="b1n2">Nota 2:</label>
+                <input type="number" id="b1n2" min="0" max="10" step="0.1" value="0"><br>
+                <p class="media-bimestre">Média Bimestral: <span id="mb1">0.0</span></p>
+            </div>
+
+            <div class="bimestre" id="bimestre-2">
+                <h2>2º Bimestre</h2>
+                <label for="b2n1">Nota 1:</label>
+                <input type="number" id="b2n1" min="0" max="10" step="0.1" value="0"><br>
+                <label for="b2n2">Nota 2:</label>
+                <input type="number" id="b2n2" min="0" max="10" step="0.1" value="0"><br>
+                <p class="media-bimestre">Média Bimestral: <span id="mb2">0.0</span></p>
+            </div>
+
+            <div class="bimestre" id="bimestre-3">
+                <h2>3º Bimestre</h2>
+                <label for="b3n1">Nota 1:</label>
+                <input type="number" id="b3n1" min="0" max="10" step="0.1" value="0"><br>
+                <label for="b3n2">Nota 2:</label>
+                <input type="number" id="b3n2" min="0" max="10" step="0.1" value="0"><br>
+                <p class="media-bimestre">Média Bimestral: <span id="mb3">0.0</span></p>
+            </div>
+
+            <div class="bimestre" id="bimestre-4">
+                <h2>4º Bimestre</h2>
+                <label for="b4n1">Nota 1:</label>
+                <input type="number" id="b4n1" min="0" max="10" step="0.1" value="0"><br>
+                <label for="b4n2">Nota 2:</label>
+                <input type="number" id="b4n2" min="0" max="10" step="0.1" value="0"><br>
+                <p class="media-bimestre">Média Bimestral: <span id="mb4">0.0</span></p>
+            </div>
+        </div>
+        
+        <button onclick="calcularMedias()">Calcular Média Anual</button>
+
+        <div id="resultado-final">
+            <h2>Resultado Final</h2>
+            <p>Média Anual: <span id="media-anual">0.0</span></p>
+            <p>Situação: <span id="situacao">Aguardando cálculo...</span></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
